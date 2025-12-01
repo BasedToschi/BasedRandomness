@@ -1,0 +1,26 @@
+{
+  "name": "block_rng",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "generate-verifier": "tsx scripts/generate-verifier.ts",
+    "test": "echo \"Run 'nargo test' to test the Noir circuit\""
+  },
+  "keywords": [
+    "noir",
+    "zk",
+    "randomness"
+  ],
+  "author": "BasedRandomness Contributors",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@aztec/bb.js": "^2.1.7",
+    "@noir-lang/backend_barretenberg": "^0.36.0",
+    "@noir-lang/noir_js": "^1.0.0-beta.15",
+    "@types/node": "^24.10.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}

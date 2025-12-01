@@ -1,0 +1,41 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+*.env
+
+# Documentation (work in progress)
+*.md
+!README.md
+
+# Foundry
+cache/
+out/
+broadcast/
+
+# Node
+node_modules/
+dist/
+*.log
+npm-debug.log*
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.lock
+target/
+build/
+
+# Secrets
+*.key
+*.pem

@@ -1,0 +1,36 @@
+[profile.default]
+src = "contracts"
+out = "out"
+libs = ["lib"]
+test = "test"
+script = "script"
+
+# Solidity version
+solc_version = "0.8.28"
+
+# Optimizer settings (required for large verifier contract)
+optimizer = true
+optimizer_runs = 200
+
+# Additional settings
+via_ir = false
+verbosity = 3
+
+# EVM version
+evm_version = "cancun"
+
+# Fuzz testing
+fuzz = { runs = 256 }
+
+[profile.ci]
+fuzz = { runs = 10000 }
+
+[rpc_endpoints]
+# Add your RPC endpoints here when deploying
+sepolia = "${SEPOLIA_RPC_URL}"
+mainnet = "${MAINNET_RPC_URL}"
+
+[etherscan]
+# Add your Etherscan API key for verification
+sepolia = { key = "${ETHERSCAN_API_KEY}" }
+mainnet = { key = "${ETHERSCAN_API_KEY}" }

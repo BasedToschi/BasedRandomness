@@ -1,0 +1,17 @@
+# Example prover inputs for testing
+# These will be replaced with actual values during proof generation
+
+# Public inputs (order matters!)
+block_root = "0x0000000000000000000000000000000000000000000000000000000000000001"
+start_block = "100"
+window_size = "200"
+rand_seed = "0x0000000000000000000000000000000000000000000000000000000000000002"
+
+# Private inputs (witness)
+index = "42"
+leaf = "0x0000000000000000000000000000000000000000000000000000000000012345"
+merkle_path = [
+    "0x0", "0x0", "0x0", "0x0", "0x0",
+    "0x0", "0x0", "0x0", "0x0", "0x0"
+]
+path_indices = "0"
